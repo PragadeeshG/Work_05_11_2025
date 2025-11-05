@@ -1,0 +1,16 @@
+create table if not exists file_integ_service_account(
+api_key Integer not null,
+account_name Integer null,
+description varchar(255) null,
+client_id varchar(255) null,
+client_secret varchar(255) null,
+auth_type varchar(255) null,
+scope char null,
+rotation_required varchar(255) null,
+updated_at varchar(255) null,
+last_used_at varchar(255) null,
+expiry_date varchar(255) null,
+created_by varchar(255) null,
+crated_at varchar(255) null,
+metadata varchar(255) null,
+constraint file_integ_service_account_pk primary key(api_key));

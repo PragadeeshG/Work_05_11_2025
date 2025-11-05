@@ -1,0 +1,15 @@
+create table if not exists file_integ_service_account_owner(
+account_owner_id Integer not null,
+template_owner varchar(255) null,
+active_account char null,
+type_id Integer null,
+type_name varchar(255) null,
+template_stat varchar(255) null,
+template_org_code Integer null,
+authorizer_count Integer null,
+account_country_code varchar(255) null,
+account_region_code Integer null,
+account_definition varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint file_integ_service_account_owner_pk primary key(account_owner_id));
